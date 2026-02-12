@@ -24,7 +24,7 @@ Back home, Elena reflects on her health goals: exercising regularly, drinking en
 
 **Business Requirements**
 
-Elena would like Software to keep her fitness goals organized. She would like to be able to track each metric separately to avoid clutter. She needs a consistent way to measure her activities that will be easy to remember. She would like to be able to report her fitness activities to her doctor.
+Elena would like Software to keep her fitness goals organized. She would like to be able to track each metric separately to avoid clutter but using a single tool. She needs a consistent way to measure her activities that will be easy to remember. She would like to be able to report her fitness activities to her doctor.
 
 **Use Cases**
 * UC1: Elena logs a fitness activity.
@@ -32,5 +32,6 @@ Elena would like Software to keep her fitness goals organized. She would like to
 > * FR2: Create a persistent data solution to log the data Elana enters.
 * UC2: Elena Checks her fitness activities
 > * FR2: Build a UI to display all of the fitness activities and metrics Elana tracks.
+> * NR1: The display should be uncluttered and easy to understand.
 * UC3: Elana gives a fitness activity report to her doctor.
 > * FR3: Create a printable report or file that summarizes the metrics Elana would like to report on.
