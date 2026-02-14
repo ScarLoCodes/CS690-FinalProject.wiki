@@ -30,7 +30,7 @@ Elena would like Software to keep her fitness goals organized. She would like to
 * UC1: Elena sets a fitness goal for a metric.
 > * FR1: A fitness goal will be added to track a specific metric and time frame.
 * UC2: Elena logs a fitness activity.
-> * FR2: the app will display and long activities and their metrics
+> * FR2: the app will display and log activities and their metrics
 * UC3: Elena Checks her fitness activities
 > * FR3: Build a UI to display all of the fitness activities and metrics Elana tracks.
 > * NR1: The display will be uncluttered and easy to understand.
