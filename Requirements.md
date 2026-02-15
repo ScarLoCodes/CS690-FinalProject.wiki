@@ -45,6 +45,11 @@ We will build a wellness tracking app with a simple UI, daily reminders, and rep
 > * [FR9: a report will be saved to a human-readable text file.](https://github.com/ScarLoCodes/CS690-FinalProject/issues/17)
 > * [FR10: The User can specify which data to include in the exported summary](https://github.com/ScarLoCodes/CS690-FinalProject/issues/18)
 
+# Constraits
+
+* The UI Must be Console-Based.
+* The program will be built with .NET 10, the current version.
+
 # Prioritization
 
 **High Priority:** Core functionality required for the app to log and display activities and goals in a persistent manner. These features make up the MVP.
