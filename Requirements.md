@@ -28,13 +28,21 @@ We will build a wellness tracking app with a simple UI, daily reminders, and rep
 
 **Use Cases**
 * UC1: Elena sets a fitness goal for a metric.
-> * FR1: A fitness goal will be added to track a specific metric and time frame.
+> * FR1: A fitness goal will have a deadline or time period.
+> * FR#: The user will set a goal for physical activity, hydration, and nutrition.
 * UC2: Elena logs a fitness activity.
 > * FR2: the app will display and log activities and their metrics
+> * FR#: The user will log physical, hydration, and nutritional information.
+> * FR#: The app will add logged activities to the goals and display the progress to the user
+> * NR#: Integrity - The user should be able to have persistent data that they can load, save, and delete
 * UC3: Elena Checks her fitness activities
 > * FR3: Build a UI to display all of the fitness activities and metrics Elana tracks.
-> * NR1: The display will be uncluttered and easy to understand.
+> * FR#: The UI will have the option to view goals and view the latest activities.
+> * FR#: The user will be able to view a summary of all goals and activities.
+> * NR1: Usability - The display will be simple and direct to avoid a cluttered appearance and help the user stay organized.
 * UC4: Elana is reminded to log an activity
 > * FR4: daily reminders to log activities will be sent to the user
+> * FR#: The user will be able to set, edit, and delete reminders.
 * UC5: Elana gives a fitness activity report to her doctor.
-> * FR5: a report will be saved to a file.
+> * FR5: a report will be saved to a human-readable text file.
+> * FR#: The User can specify which data to include in the exported summary
