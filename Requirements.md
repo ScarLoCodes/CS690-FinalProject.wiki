@@ -69,3 +69,7 @@ We will build a wellness tracking app with a simple UI, daily reminders, and rep
 > * [FR8: The user will be able to set, edit, and delete reminders.](https://github.com/ScarLoCodes/CS690-FinalProject/issues/16)
 > * [FR9: a report will be saved to a human-readable text file.](https://github.com/ScarLoCodes/CS690-FinalProject/issues/17)
 > * [FR10: The User can specify which data to include in the exported summary](https://github.com/ScarLoCodes/CS690-FinalProject/issues/18)
+
+# Prototype
+
+<img width="1595" height="891" alt="CS690 Final Project Prototype" src="https://github.com/user-attachments/assets/b5794b77-7a45-4a63-a0e2-a032701c7926" />
