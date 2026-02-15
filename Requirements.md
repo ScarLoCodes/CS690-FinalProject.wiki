@@ -24,7 +24,7 @@ Back home, Elena reflects on her health goals: exercising regularly, drinking en
 
 **Business Requirements**
 
-Elena would like Software to keep her fitness goals organized. She would like to be able to track each metric separately to avoid clutter but using a single tool. She needs a consistent way to measure her activities that will be easy to remember. She would like to be able to report her fitness activities to her doctor.
+We will build a wellness tracking app with a simple UI, daily reminders, and report summaries.
 
 **Use Cases**
 * UC1: Elena sets a fitness goal for a metric.
