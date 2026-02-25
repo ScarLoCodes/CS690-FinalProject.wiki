@@ -1,3 +1,15 @@
 # Design
 ![Domain Diagram vpd(1)](https://github.com/user-attachments/assets/c4d5bb15-46b1-41e5-b72f-e2a45ba2a43c)
 
+## Activity Diagrams
+
+UC1: Elena sets a fitness goal for a metric.
+![Untitled](https://github.com/user-attachments/assets/849b3a35-3dba-4fb9-a78b-0003184ae903)
+
+UC2: Elena logs a fitness activity.
+
+UC3: Elena Checks her fitness activities
+
+UC4: Elana is reminded to log an activity
+
+UC5: Elana gives a fitness activity report to her doctor.
