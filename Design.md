@@ -7,6 +7,7 @@ UC1: Elena sets a fitness goal for a metric.
 ![Untitled](https://github.com/user-attachments/assets/849b3a35-3dba-4fb9-a78b-0003184ae903)
 
 UC2: Elena logs a fitness activity.
+![UseCase2Diagram](https://github.com/user-attachments/assets/c764d426-30d0-46a9-8b6a-dda439e38863)
 
 UC3: Elena Checks her fitness activities
 
