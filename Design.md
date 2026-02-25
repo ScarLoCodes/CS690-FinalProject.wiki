@@ -10,6 +10,7 @@ UC2: Elena logs a fitness activity.
 ![UseCase2Diagram](https://github.com/user-attachments/assets/c764d426-30d0-46a9-8b6a-dda439e38863)
 
 UC3: Elena Checks her fitness activities
+![UseCase3Diagram](https://github.com/user-attachments/assets/96021928-7850-4268-b1db-da2d4f0045c3)
 
 UC4: Elana is reminded to log an activity
 
