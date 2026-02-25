@@ -16,6 +16,9 @@ UC3: Elena Checks her fitness activities
 ![UseCase3Diagram](https://github.com/user-attachments/assets/96021928-7850-4268-b1db-da2d4f0045c3)
 
 UC4: Elana is reminded to log an activity
-![UseCase3Diagram](https://github.com/user-attachments/assets/685188bd-d4f7-4352-9302-9e7e0909f5a2)
+![UseCase4Diagram](https://github.com/user-attachments/assets/87c19eff-64c9-4031-8a10-22f56eef61a4)
+
 
 UC5: Elana gives a fitness activity report to her doctor.
+![UseCase5Diagram](https://github.com/user-attachments/assets/730e0e5e-39fe-4f87-8569-1b03772243ea)
+
