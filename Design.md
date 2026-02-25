@@ -23,3 +23,6 @@ UC5: Elana gives a fitness activity report to her doctor.
 
 ![UseCase5Diagram](https://github.com/user-attachments/assets/730e0e5e-39fe-4f87-8569-1b03772243ea)
 
+## Architecture Diagram
+
+<img width="1758" height="795" alt="image" src="https://github.com/user-attachments/assets/e803942c-2c39-4bbf-a126-35355eb7782f" />
