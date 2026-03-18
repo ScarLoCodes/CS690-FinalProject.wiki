@@ -1,5 +1,3 @@
-# User Documentation
-
 ## Contents
 
 In this guide, we will go over the following features:
