@@ -1,6 +1,8 @@
 # User Documentation
 
-## contents
+## Contents
+
+In this guide, we will go over the following features:
 
 * Navigating the Home Screen
 * Setting Goals
