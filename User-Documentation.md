@@ -1,6 +1,6 @@
-#User Documentation
+# User Documentation
 
-##contents
+## contents
 
 * Navigating the Home Screen
 * Setting Goals
