@@ -2,12 +2,21 @@
 
 In this guide, we will go over the following features:
 
+* How to Deploy the App
 * Navigating the Home Screen
 * Setting Goals
 * Logging Activities
 * Creating Reminders
 * Generating a Report
 * Managing your data
+
+ ## How to Deploy the App
+
+ To install the wellness tracker, first clone or download this repository to your machine.: https://github.com/ScarLoCodes/CS690-FinalProject/
+
+ Next, navigate to the release folder of the project: WellnessTracker/WellnessTracker/bin/Release/net10.0
+
+ This folder contains the latest stable releaase of the wellness tracker. To run the program, click on or run WellnessTracker.exe
 
 ## Navigating the Home Screen
 
