@@ -19,7 +19,7 @@ When you first open the Wellness Tracker, you will be greeted by the home screen
 a brief summary of your current goals and some of your latest activities that you've logged. It will also display any
 reminders that you've set. 
 
-The menu on the home screen (and all other menus) can be navigated with the arrow keys. Selections can be made with the space bar or Enter key.
+The menu on the home screen (and all other menus) can be navigated with the arrow keys. Selections can be made with the space bar or Enter key. The Space and Enter keys are also used to submit responses to questions or inputs.
 
 ## Setting Goals
 
@@ -28,3 +28,25 @@ The first time you open the Wellness Tracker, you will have no goals set. To set
 <img width="377" height="237" alt="image" src="https://github.com/user-attachments/assets/45f53190-d1e8-4e10-b621-f1ccb9a3001d" />
 
 This menu displays all current goals. From here, you can add, update, or delete goals. Adding a goal will ask you some questions and details about the goal. Simply follow the instructions on the screen and press Enter or Space to proceed to the next step. Once finished, you will be returned to the Main Menu and your new goal will be included in the Summary.
+
+## Logging Activities
+
+<img width="447" height="332" alt="image" src="https://github.com/user-attachments/assets/a78d8efd-f24d-4d62-888c-c1622034f6b8" />
+
+To log an activity, Select "Log Activity" on the main menu. In this Activity menu, you have the option to add or delete activities.
+By selecting "Add Activity", you will be prompted to select a goal to log the activity with. Simply follow the instructions presented on the screen. Once you are finished, the activity will be logged and progress towards the goal will be added and shown on the summary on the Main Menu.
+
+To delete an activity, select the "Delete Activity" option. Deleting an activity removes it from the goal and removes the progress it contributed towards the goal.
+
+###NOTE: You cannot log an activity without first creating a goal. 
+
+## Creating Reminders
+
+<img width="461" height="193" alt="image" src="https://github.com/user-attachments/assets/29b0e89c-915f-4a3c-bbe6-eb029e335634" />
+
+Reminders are texts that are displayed at the top of the Main Menu. These can be used to remind you to log activities or other tasks you might need help remembering. 
+
+To set a reminder, select "Manage Reminders" from the main menu. On the reminders screen, you can set or delete reminders. Selecting "Set Reminder" allows you to type in a new reminder. You can have as many reminders as you'd like. Once you are done with a reminder, Select "Delete Reminder" and choose the reminder you'd like to remove.
+
+## Generating a Report
+## Managing your data
