@@ -68,7 +68,6 @@ To manage your data in the Wellness Tracker app, select the "Manage Data" option
 <img width="293" height="153" alt="image" src="https://github.com/user-attachments/assets/1c931ca7-5bca-41d5-9e37-6b8a32c5645b" />
 
 From here, you can save, load, or clear your data for the app.
+The app will automatically load your data when you open it and it will automatically save your data when you select the "Exit" option from the main menu.
 
-### Some notes about your data:
-
-When the Wellness Tracker starts, it will create a data file for you if you do not already have one. When you select the "Exit" option to close the app, it will automatically save your data before closing. If you need to backup your data, copy the file named "wellness_data.json" from the app directory to another location on your computer.
+If you need to backup your data, copy the file named "wellness_data.json" from the app directory to another location on your computer.
