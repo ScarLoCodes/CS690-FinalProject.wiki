@@ -38,7 +38,7 @@ By selecting "Add Activity", you will be prompted to select a goal to log the ac
 
 To delete an activity, select the "Delete Activity" option. Deleting an activity removes it from the goal and removes the progress it contributed towards the goal.
 
-### NOTE: You cannot log an activity without first creating a goal. 
+**NOTE: You cannot log an activity without first creating a goal.**
 
 ## Creating Reminders
 
