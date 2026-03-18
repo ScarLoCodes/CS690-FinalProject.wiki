@@ -38,7 +38,7 @@ By selecting "Add Activity", you will be prompted to select a goal to log the ac
 
 To delete an activity, select the "Delete Activity" option. Deleting an activity removes it from the goal and removes the progress it contributed towards the goal.
 
-###NOTE: You cannot log an activity without first creating a goal. 
+### NOTE: You cannot log an activity without first creating a goal. 
 
 ## Creating Reminders
 
@@ -49,4 +49,16 @@ Reminders are texts that are displayed at the top of the Main Menu. These can be
 To set a reminder, select "Manage Reminders" from the main menu. On the reminders screen, you can set or delete reminders. Selecting "Set Reminder" allows you to type in a new reminder. You can have as many reminders as you'd like. Once you are done with a reminder, Select "Delete Reminder" and choose the reminder you'd like to remove.
 
 ## Generating a Report
+
+The Wellness Tracker features a reporting function to export your goals and activities into a readable text document. 
+To generate a report, select "Print Report" from the main menu.
+
+<img width="251" height="178" alt="image" src="https://github.com/user-attachments/assets/fe33f7a7-dc05-4cbc-8dd2-5d6c9d4b8d5d" />
+
+Next, you'll be prompted to enter the name of the file for your report. Once submitted, the report will be created in the file path of the program.
+The produced text file can be opened with Notepad on windows or any other text editing software.
+
+<img width="413" height="300" alt="image" src="https://github.com/user-attachments/assets/a333bb26-868d-404b-9b94-6720e3922a98" />
+
+
 ## Managing your data
