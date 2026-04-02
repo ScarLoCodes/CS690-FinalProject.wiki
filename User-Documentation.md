@@ -7,6 +7,7 @@ In this guide, we will go over the following features:
 * Setting Goals
 * Logging Activities
 * Creating Reminders
+* View All Progress
 * Generating a Report
 * Managing your data
 
