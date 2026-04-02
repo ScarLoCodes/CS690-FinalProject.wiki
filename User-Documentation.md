@@ -43,7 +43,9 @@ The first time you open the Wellness Tracker, you will have no goals set. To set
 
 <img width="377" height="237" alt="image" src="https://github.com/user-attachments/assets/45f53190-d1e8-4e10-b621-f1ccb9a3001d" />
 
-This menu displays all current goals. From here, you can add, update, or delete goals. Adding a goal will ask you some questions and details about the goal. Simply follow the instructions on the screen and press Enter or Space to proceed to the next step. Once finished, you will be returned to the Main Menu and your new goal will be included in the Summary.
+This menu displays all current goals. From here, you can add, update, or delete goals. Adding a goal will ask you some questions and details about the goal. One option allows you to set the goal to be daily or weekly so that it can refresh after the period ends. Simply follow the instructions on the screen and press Enter or Space to proceed to the next step. Once finished, you will be returned to the Main Menu and your new goal will be included in the Summary.
+
+NOTE: When you set a goal to be daily or weekly, it will refresh on or after the morning of the due date. The program will ask you if you'd like to create a report prior to the refresh.
 
 ## Logging Activities
 
@@ -64,6 +66,13 @@ Reminders are texts that are displayed at the top of the Main Menu. These can be
 
 To set a reminder, select "Manage Reminders" from the main menu. On the reminders screen, you can set or delete reminders. Selecting "Set Reminder" allows you to type in a new reminder. You can have as many reminders as you'd like. Once you are done with a reminder, Select "Delete Reminder" and choose the reminder you'd like to remove.
 
+## View Current Progress
+
+<img width="421" height="129" alt="image" src="https://github.com/user-attachments/assets/2ad4fc54-0c6a-4120-99b7-4152ec74913f" />
+
+The summary that displays at the top of the main menu is only a summary of all the activities and goals. To view a more complete record,
+select "View All Progress" from the main menu. this will display a full summary of all goals and activities currently entered into the application.
+
 ## Generating a Report
 
 The Wellness Tracker features a reporting function to export your goals and activities into a readable text document. 
@@ -71,7 +80,7 @@ To generate a report, select "Print Report" from the main menu.
 
 <img width="251" height="178" alt="image" src="https://github.com/user-attachments/assets/fe33f7a7-dc05-4cbc-8dd2-5d6c9d4b8d5d" />
 
-Next, you'll be prompted to enter the name of the file for your report. Once submitted, the report will be created in the file path of the program.
+Next, you'll be prompted to select which goals to include in the report. Next, enter the name of the file for your report. Once submitted, the report will be created in the file path of the program.
 The produced text file can be opened with Notepad on windows or any other text editing software.
 
 <img width="413" height="300" alt="image" src="https://github.com/user-attachments/assets/a333bb26-868d-404b-9b94-6720e3922a98" />
