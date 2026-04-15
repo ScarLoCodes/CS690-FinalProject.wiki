@@ -43,7 +43,8 @@ The menu on the home screen (and all other menus) can be navigated with the arro
 
 The first time you open the Wellness Tracker, you will have no goals set. To set a goal, navigate to the "Manage Goals" option.
 
-<img width="377" height="237" alt="image" src="https://github.com/user-attachments/assets/45f53190-d1e8-4e10-b621-f1ccb9a3001d" />
+<img width="1343" height="355" alt="image" src="https://github.com/user-attachments/assets/61b37c63-88a0-4754-bfae-4b59ff380ff5" />
+
 
 This menu displays all current goals. From here, you can add, update, or delete goals. Adding a goal will ask you some questions and details about the goal. One option allows you to set the goal to be daily or weekly so that it can refresh after the period ends. Simply follow the instructions on the screen and press Enter or Space to proceed to the next step. Once finished, you will be returned to the Main Menu and your new goal will be included in the Summary.
 
