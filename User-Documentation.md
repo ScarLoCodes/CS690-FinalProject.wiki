@@ -30,7 +30,8 @@ In this guide, we will go over the following features:
 
 ## Navigating the Home Screen
 
-<img width="460" height="445" alt="image" src="https://github.com/user-attachments/assets/efa475e2-b24b-4979-b4a6-45c60c09c197" />
+<img width="1353" height="404" alt="image" src="https://github.com/user-attachments/assets/204a8720-82d2-4593-9649-51b1efec9d9c" />
+
 
 When you first open the Wellness Tracker, you will be greeted by the home screen. The home screen will display 
 a brief summary of your current goals and some of your latest activities that you've logged. It will also display any
