@@ -52,7 +52,7 @@ NOTE: When you set a goal to be daily or weekly, it will refresh on or after the
 
 ## Logging Activities
 
-<img width="447" height="332" alt="image" src="https://github.com/user-attachments/assets/a78d8efd-f24d-4d62-888c-c1622034f6b8" />
+<img width="502" height="149" alt="image" src="https://github.com/user-attachments/assets/c3efe4aa-71df-4818-b491-584ee39a170b" />
 
 To log an activity, Select "Log Activity" on the main menu. In this Activity menu, you have the option to add or delete activities.
 By selecting "Add Activity", you will be prompted to select a goal to log the activity with. Simply follow the instructions presented on the screen. Once you are finished, the activity will be logged and progress towards the goal will be added and shown on the summary on the Main Menu.
@@ -63,7 +63,8 @@ To delete an activity, select the "Delete Activity" option. Deleting an activity
 
 ## Creating Reminders
 
-<img width="461" height="193" alt="image" src="https://github.com/user-attachments/assets/29b0e89c-915f-4a3c-bbe6-eb029e335634" />
+<img width="711" height="153" alt="image" src="https://github.com/user-attachments/assets/f2bb93aa-31ff-4bef-bd7b-6b3877ba19d5" />
+
 
 Reminders are texts that are displayed at the top of the Main Menu. These can be used to remind you to log activities or other tasks you might need help remembering. 
 
@@ -71,17 +72,19 @@ To set a reminder, select "Manage Reminders" from the main menu. On the reminder
 
 ## View Current Progress
 
-<img width="421" height="129" alt="image" src="https://github.com/user-attachments/assets/2ad4fc54-0c6a-4120-99b7-4152ec74913f" />
+<img width="1330" height="319" alt="image" src="https://github.com/user-attachments/assets/8303e3c1-b702-4a98-908f-88edc4f00445" />
 
 The summary that displays at the top of the main menu is only a summary of all the activities and goals. To view a more complete record,
 select "View All Progress" from the main menu. this will display a full summary of all goals and activities currently entered into the application.
+You can press any key to return to the main menu once you are finished.
 
 ## Generating a Report
 
 The Wellness Tracker features a reporting function to export your goals and activities into a readable text document. 
 To generate a report, select "Print Report" from the main menu.
 
-<img width="251" height="178" alt="image" src="https://github.com/user-attachments/assets/fe33f7a7-dc05-4cbc-8dd2-5d6c9d4b8d5d" />
+<img width="700" height="196" alt="image" src="https://github.com/user-attachments/assets/2f0467ae-31c3-41e8-b4ab-0fc80a74a287" />
+
 
 Next, you'll be prompted to select which goals to include in the report. Next, enter the name of the file for your report. Once submitted, the report will be created in the file path of the program.
 The produced text file can be opened with Notepad on windows or any other text editing software.
