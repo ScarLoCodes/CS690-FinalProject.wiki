@@ -46,7 +46,7 @@ The first time you open the Wellness Tracker, you will have no goals set. To set
 <img width="1343" height="355" alt="image" src="https://github.com/user-attachments/assets/61b37c63-88a0-4754-bfae-4b59ff380ff5" />
 
 
-This menu displays all current goals. From here, you can add, update, or delete goals. Adding a goal will ask you some questions and details about the goal. One option allows you to set the goal to be daily or weekly so that it can refresh after the period ends. Simply follow the instructions on the screen and press Enter or Space to proceed to the next step. Once finished, you will be returned to the Main Menu and your new goal will be included in the Summary.
+This menu displays all current goals and a how close you are to completing them with a percentage and colored graph. From here, you can add, update, or delete goals. Adding a goal will ask you some questions and details about the goal. One option allows you to set the goal to be daily or weekly so that it can refresh after the period ends. Simply follow the instructions on the screen and press Enter or Space to proceed to the next step. Once finished, you will be returned to the Main Menu and your new goal will be included in the Summary.
 
 NOTE: When you set a goal to be daily or weekly, it will refresh on or after the morning of the due date. The program will ask you if you'd like to create a report prior to the refresh.
 
